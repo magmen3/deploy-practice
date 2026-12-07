@@ -1,0 +1,16 @@
+{
+  "name": "deploy-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Кластер без контейнеров для учебной практики: контроллер, агенты и сервис полезной нагрузки",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "controller": "node src/controller/main.js",
+    "agent": "node src/agent/main.js",
+    "payload": "node src/payload/main.js",
+    "demo": "node scripts/demo.js"
+  }
+}

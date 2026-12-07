@@ -1,0 +1,22 @@
+[Unit]
+Description=LXP deployment agent
+Documentation=https://github.com/magmen3/deploy-practice
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=lxp
+Group=lxp
+WorkingDirectory=/opt/lxp
+EnvironmentFile=/etc/lxp/agent.env
+ExecStart=/usr/bin/node /opt/lxp/src/agent/main.js
+Restart=always
+RestartSec=2
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

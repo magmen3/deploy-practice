@@ -1,0 +1,11 @@
+{
+  "name": "payload",
+  "command": "node",
+  "args": ["src/payload/main.js"],
+  "portRange": [7100, 7189],
+  "healthPath": "/health",
+  "readyTimeoutMs": 6000,
+  "env": {
+    "WORK_MS": "2"
+  }
+}
